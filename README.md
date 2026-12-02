@@ -33,7 +33,7 @@ npm run push-release-commit
 
 ## Requirements
 
-- Node.js 20.0.0 or higher
+- Node.js 22.13.0 or higher
 
 ## 1. Installation
 
@@ -70,12 +70,12 @@ npm publish --access public
 2. Scroll to **"Trusted Publishing"** section
 3. Click **"Add GitHub Actions"**
 4. Fill in:
-   | Field | Value |
-   |-------|-------|
-   | Owner | Your GitHub username or org (e.g., `laststance`) |
-   | Repository | Your repo name (e.g., `my-package`) |
-   | Workflow | `release.yml` |
-   | Environment | _(leave empty)_ |
+   | Field       | Value                                            |
+   | ----------- | ------------------------------------------------ |
+   | Owner       | Your GitHub username or org (e.g., `laststance`) |
+   | Repository  | Your repo name (e.g., `my-package`)              |
+   | Workflow    | `release.yml`                                    |
+   | Environment | _(leave empty)_                                  |
 5. Click **"Add Trusted Publisher"**
 
 #### Step 3: (Recommended) Disable Token Publishing
